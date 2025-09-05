@@ -1,0 +1,3 @@
+Ati “Urushako ni ijambo rinini, ariko reba ni inshuti yanjye magara. Guhana amakuru biba bihari. Ntabwo turatongana. Kuva twarushinga, abana bacu ntabwo barabibona, ntabwo bigeze batubona twashanye cyangwa tubwirana nabi. Ntabwo bigeze babona umwe muri twe ari umuvumo ku wundi. Uzi impamvu? Kubera kuganira tukungurana ibitekerezo.”
+
+Yakomeje avuga ko iyo abantu batonganye birangira nta n’umwe wumvise undi, akavuga ko nta kibazo cyabayeho gikemurwa binyuze mu gushihurana. Avuga ko iyo nta kintu bumvikanaho bahitamo kukiganiraho buri wese akazana igitekerezo cye, ariko mu buryo bwiza.
